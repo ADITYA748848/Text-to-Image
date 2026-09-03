@@ -36,7 +36,7 @@ const Header = () => {
     transition={{duration:1}}
     whileInView={{opacity:1, y:0}}
     viewport={{once:true}}>
-      <motion.div className='text-stone-500 inline-flex text-center gap-2 bg-white px-6 py-1 rounded-full border hover:scale-105 border-neutral-500 transition-all duration-700'
+      <motion.div className='text-stone-500 inline-flex text-center gap-2 bg-green px-6 py-1 rounded-full border hover:scale-105 border-neutral-500 transition-all duration-600'
       initial={{opacity:0, y:-20}}
       animate={{opacity:1, y:0}}
       viewport={{delay:0.2, duration:0.8}}>
@@ -54,7 +54,7 @@ const Header = () => {
       transition={{delay:0.6,duration:0.8}}
       >Unleash boundless creativity with AI – Turn your thoughts into stunning visual art instantly. Just type, and watch the magic unfold.</motion.p>
 
-      <motion.button onClick={onClickHandler} className='sm:text-lg text-white bg-pink-700 w-auto mt-8 px-12 py-2.5 flex items-center gap-2 rounded-full'
+      <motion.button onClick={onClickHandler} className='sm:text-lg text-white bg-green-700 w-auto mt-8 px-12 py-2.5 flex items-center gap-2 rounded-full'
       whileHover={{scale:1.05}}
       whileTap={{scale:0.95}}
       initial={{opacity:0}}
@@ -81,7 +81,7 @@ const Header = () => {
       initial={{opacity:0}}
       animate={{opacity:1}}
       transition={{delay:1.2,duration:0.8}}
-      className='mt-2 text-neutral-600'>Generated images from ImageZ</motion.p>
+      className='mt-2 text-neutral-600'>Generated images from Image</motion.p>
     </motion.div>
   )
 }
